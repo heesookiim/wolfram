@@ -1,0 +1,16 @@
+{
+  "server": {
+    "url": "https://www.wolframalpha.com"
+  },
+  "authentication": [],
+  "operations": [
+  {
+    "description": "Evaluate Wolfram Language code",
+    "name": "get_wolfram_cloud_results"
+  },
+  {
+    "description": "Get Wolfram|Alpha results",
+    "name": "get_wolfram_alpha_results"
+  }
+]
+}
